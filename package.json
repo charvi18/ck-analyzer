@@ -1,0 +1,21 @@
+{
+  "name": "ck-analyzer",
+  "version": "1.0.0",
+  "description": "CK Metrics Analyzer Tool",
+  "main": "dist/analyzer.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --loader ts-node/esm src/analyzer.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ts-morph": "^23.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.4.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
